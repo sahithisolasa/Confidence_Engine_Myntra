@@ -1,0 +1,6 @@
+{
+  "name": "Myntra Confidence Engine",
+  "description": "AI-Powered Decision Support for Confident Fashion Shopping on Myntra",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
